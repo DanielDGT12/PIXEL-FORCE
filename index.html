@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pixel Force Studios</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <!-- Header -->
+  <header class="bg-gray-800 p-4 flex justify-between items-center shadow-md fixed top-0 w-full z-50">
+  <!-- Logo -->
+  <div class="flex items-center space-x-3">
+    <img src="img/logo.jpeg" alt="Pixel Force Studios Logo" class="h-10">
+    <span class="text-2xl font-bold text-indigo-400">Pixel Force Studios</span>
+  </div>
+
+  <!-- Menú -->
+  <nav>
+    <a href="#inicio" class="px-3 hover:text-indigo-400">Inicio</a>
+    <a href="#nosotros" class="px-3 hover:text-indigo-400">Nosotros</a>
+    <a href="#servicios" class="px-3 hover:text-indigo-400">Servicios</a>
+    <a href="#portafolio" class="px-3 hover:text-indigo-400">Portafolio</a>
+    <a href="#equipo" class="px-3 hover:text-indigo-400">Equipo</a>
+    <a href="#contacto" class="px-3 hover:text-indigo-400">Contacto</a>
+  </nav>
+</header>
+
+  <!-- Hero Section -->
+  <section id="inicio" class="h-screen flex flex-col justify-center items-center text-center bg-cover bg-center" style="background-image: url('img/banner.jpg');">
+    <h2 class="text-5xl font-extrabold drop-shadow-lg">Crea, juega, vive la aventura.</h2>
+    <p class="mt-4 text-lg text-gray-300">Transformamos ideas en experiencias inmersivas.</p>
+    <a href="#portafolio" class="mt-6 bg-indigo-500 px-6 py-3 rounded-lg shadow hover:bg-indigo-600">Explorar</a>
+  </section>
+
+  <!-- Nosotros -->
+  <section id="nosotros" class="p-16 bg-gray-800">
+    <h2 class="text-4xl font-bold mb-6 text-indigo-400">Nosotros</h2>
+    <p class="mb-4">Pixel Force Studios es una casa desarrolladora y distribuidora de videojuegos enfocada en ofrecer experiencias inmersivas y de alta calidad dentro del entretenimiento interactivo.</p>
+    <p><strong>Misión:</strong> Desarrollar y distribuir videojuegos innovadores que conecten con los jugadores a través de experiencias únicas, combinando creatividad, tecnología y pasión.</p>
+    <p class="mt-2"><strong>Visión:</strong> Ser un referente global en la industria independiente, reconocido por transformar ideas en mundos memorables e impulsar el futuro del entretenimiento digital.</p>
+  </section>
+
+  <!-- Servicios -->
+  <section id="servicios" class="p-16">
+    <h2 class="text-4xl font-bold mb-6 text-indigo-400">Qué hacemos</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-700 p-6 rounded-xl shadow">🎮 Desarrollo multiplataforma con Unity, Unreal y Godot</div>
+      <div class="bg-gray-700 p-6 rounded-xl shadow">🎨 Arte digital, narrativa y sonido original</div>
+      <div class="bg-gray-700 p-6 rounded-xl shadow">🌍 Distribución global (Steam, Epic, PlayStation, Xbox, Nintendo)</div>
+    </div>
+  </section>
+
+  <!-- Portafolio -->
+  <section id="portafolio" class="p-16 bg-gray-800">
+    <h2 class="text-4xl font-bold mb-6 text-indigo-400">Portafolio</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-gray-700 p-6 rounded-xl shadow">Juego 1 - Terror</div>
+      <div class="bg-gray-700 p-6 rounded-xl shadow">Juego 2 - RPG</div>
+      <div class="bg-gray-700 p-6 rounded-xl shadow">Juego 3 - Sandbox</div>
+    </div>
+  </section>
+
+ <!-- Gestión Estratégica -->
+<section id="gestion" class="p-16">
+  <h2 class="text-4xl font-bold mb-6 text-indigo-400">Gestión Estratégica</h2>
+
+  <!-- DOFA -->
+  <div class="mb-12">
+    <h3 class="text-2xl font-semibold mb-4">Análisis DOFA</h3>
+    <img src="img/dofa.png" alt="Matriz DOFA" class="rounded-lg shadow-lg w-full max-w-3xl mx-auto">
+  </div>
+
+  <!-- Matriz de Riesgos -->
+<div class="mb-12">
+  <h3 class="text-2xl font-semibold mb-4">Matriz de Riesgos</h3>
+  <div class="overflow-x-auto">
+    <table class="table-auto w-full border-collapse text-sm md:text-base">
+      <thead>
+        <tr class="bg-indigo-600 text-white">
+          <th class="p-3 border border-gray-700">Categoría</th>
+          <th class="p-3 border border-gray-700">Riesgo</th>
+          <th class="p-3 border border-gray-700">Descripcion</th>
+          <th class="p-3 border border-gray-700">Probabilidad</th>
+          <th class="p-3 border border-gray-700">Impacto</th>
+          <th class="p-3 border border-gray-700">Nivel</th>
+          <th class="p-3 border border-gray-700">Mitigación</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Estratégico -->
+        <tr class="bg-gray-800 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Estratégico</td>
+          <td class="p-3 border border-gray-700">Pérdida de posicionamiento en el mercado</td>
+          <td class="p-3 border border-gray-700">Competidores internacionales lanzan productos similares con mayor inversión.</td>
+          <td class="p-3 border border-gray-700">Media</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-red-500 font-bold">Alto</td>
+          <td class="p-3 border border-gray-700">Diferenciación, innovación y marketing digital</td>
+        </tr>
+        <!-- Operativo -->
+        <tr class="bg-gray-900 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Operativo</td>
+          <td class="p-3 border border-gray-700">Retrasos en el desarrollo</td>
+          <td class="p-3 border border-gray-700">Fallas en la planificación, sobrecarga de tareas o mala coordinación de equipos.</td>
+          <td class="p-3 border border-gray-700">Alta</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-red-600 font-bold">Crítico</td>
+          <td class="p-3 border border-gray-700">Metodologías ágiles, control de hitos</td>
+        </tr>
+        <!-- Tecnológico -->
+        <tr class="bg-gray-800 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Tecnológico</td>
+          <td class="p-3 border border-gray-700">Fallos de servidores o servicios en la nube</td>
+          <td class="p-3 border border-gray-700">Interrupción de proyectos o demos por fallas de AWS, GCP o Azure.</td>
+          <td class="p-3 border border-gray-700">Media</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-yellow-400 font-bold">Alto</td>
+          <td class="p-3 border border-gray-700">Respaldo, redundancia y monitoreo</td>
+        </tr>
+        <!-- Seguridad -->
+        <tr class="bg-gray-900 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Seguridad</td>
+          <td class="p-3 border border-gray-700">Pérdida o robo de propiedad intelectual</td>
+          <td class="p-3 border border-gray-700">Filtración de código fuente, assets o ideas antes del lanzamiento.</td>
+          <td class="p-3 border border-gray-700">Alta</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-red-600 font-bold">Crítico</td>
+          <td class="p-3 border border-gray-700">Repositorios privados, NDA, cifrado y control de accesos</td>
+        </tr>
+        <!-- Financiero -->
+        <tr class="bg-gray-800 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Financiero</td>
+          <td class="p-3 border border-gray-700">Insuficiencia de capital</td>
+          <td class="p-3 border border-gray-700">Dificultad para sostener operaciones o publicar en grandes plataformas.</td>
+          <td class="p-3 border border-gray-700">Media</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-yellow-400 font-bold">Alto</td>
+          <td class="p-3 border border-gray-700">Diversificar fuentes: inversionistas, crowdfunding</td>
+        </tr>
+        <!-- Legal -->
+        <tr class="bg-gray-900 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Legal</td>
+          <td class="p-3 border border-gray-700">Incumplimiento de licencias o derechos de autor</td>
+          <td class="p-3 border border-gray-700">Uso indebido de software o contenido con copyright.</td>
+          <td class="p-3 border border-gray-700">Baja</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-yellow-400 font-bold">Medio-Alto</td>
+          <td class="p-3 border border-gray-700">Auditoría de licencias, registro de marca, verificación legal</td>
+        </tr>
+        <!-- Talento Humano -->
+        <tr class="bg-gray-800 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Talento Humano</td>
+          <td class="p-3 border border-gray-700">Rotación de personal clave</td>
+          <td class="p-3 border border-gray-700">Pérdida de programadores o artistas 3D con alto conocimiento.</td>
+          <td class="p-3 border border-gray-700">Media</td>
+          <td class="p-3 border border-gray-700">Medio</td>
+          <td class="p-3 border border-gray-700 text-yellow-300 font-bold">Medio</td>
+          <td class="p-3 border border-gray-700">Retención, bienestar laboral, capacitación continua</td>
+        </tr>
+        <!-- Comercial -->
+        <tr class="bg-gray-900 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Comercial</td>
+          <td class="p-3 border border-gray-700">Baja recepción de un videojuego</td>
+          <td class="p-3 border border-gray-700">Ventas por debajo de lo esperado debido a críticas negativas o mala visibilidad.</td>
+          <td class="p-3 border border-gray-700">Media</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-red-500 font-bold">Alto</td>
+          <td class="p-3 border border-gray-700">Pruebas de usuario, marketing con influencers, feedback gamer</td>
+        </tr>
+        <!-- Soporte y Comunidad -->
+        <tr class="bg-gray-800 hover:bg-gray-700">
+          <td class="p-3 border border-gray-700">Soporte y Comunidad</td>
+          <td class="p-3 border border-gray-700">Insatisfacción de jugadores</td>
+          <td class="p-3 border border-gray-700">Problemas en soporte post-venta o bugs no atendidos.</td>
+          <td class="p-3 border border-gray-700">Media</td>
+          <td class="p-3 border border-gray-700">Alto</td>
+          <td class="p-3 border border-gray-700 text-red-500 font-bold">Alto</td>
+          <td class="p-3 border border-gray-700">Mejorar QA, CRM de tickets, encuestas de satisfacción</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
+
+
+  <!-- Partes Interesadas -->
+<div class="mb-12">
+  <h3 class="text-2xl font-semibold mb-6">Partes Interesadas</h3>
+
+  <div class="grid md:grid-cols-2 gap-6">
+    <!-- Internas -->
+    <div class="bg-gray-800 p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h4 class="text-xl font-bold text-indigo-400 mb-4">Internas</h4>
+      <ul class="space-y-2 list-disc list-inside text-gray-300">
+        <li>Fundadores</li>
+        <li>Desarrolladores (programadores, artistas 2D/3D, guionistas)</li>
+        <li>Testers y QA</li>
+        <li>Equipo administrativo y financiero</li>
+        <li>Marketing y comunicación</li>
+        <li>Soporte técnico</li>
+      </ul>
+    </div>
+
+    <!-- Externas -->
+    <div class="bg-gray-800 p-6 rounded-xl shadow hover:shadow-lg transition">
+      <h4 class="text-xl font-bold text-indigo-400 mb-4">Externas</h4>
+      <ul class="space-y-2 list-disc list-inside text-gray-300">
+        <li>Jugadores y usuarios finales</li>
+        <li>Plataformas de distribución (Steam, Epic, PlayStation, Xbox, Nintendo)</li>
+        <li>Proveedores de software y hardware</li>
+        <li>Inversionistas y socios estratégicos</li>
+        <li>Instituciones educativas (talento joven)</li>
+        <li>Comunidad gamer, prensa e influencers especializados</li>
+      </ul>
+    </div>
+  </div>
+</div>
+
+
+  <!-- Política Integrada -->
+  <div class="mb-12">
+    <h3 class="text-2xl font-semibold mb-4">Política Integrada</h3>
+    <p class="bg-gray-700 p-6 rounded-xl shadow">
+      Pixel Force Studios se compromete a: desarrollar y distribuir videojuegos innovadores y seguros,
+      proteger la información y la propiedad intelectual, fomentar la creatividad y capacitación continua,
+      cumplir con la legislación aplicable y mejorar continuamente la experiencia del jugador.
+    </p>
+  </div>
+
+  <!-- Objetivos Integrados -->
+  <div class="mb-12">
+    <h3 class="text-2xl font-semibold mb-4">Objetivos Integrados</h3>
+    <ul class="list-disc list-inside bg-gray-700 p-6 rounded-xl shadow">
+      <li>Garantizar la satisfacción del jugador.</li>
+      <li>Proteger la información y propiedad intelectual.</li>
+      <li>Fortalecer el talento humano mediante innovación.</li>
+      <li>Incrementar la presencia de la marca en el mercado internacional.</li>
+      <li>Optimizar recursos financieros y tecnológicos.</li>
+      <li>Implementar procesos de mejora continua.</li>
+    </ul>
+  </div>
+
+  <!-- Alcance de los Sistemas Integrados -->
+  <div class="mb-12">
+    <h3 class="text-2xl font-semibold mb-4">Alcance de los Sistemas Integrados</h3>
+    <p class="bg-gray-700 p-6 rounded-xl shadow">
+      El sistema integrado de Pixel Force Studios aplica a: diseño, desarrollo y distribución de videojuegos,
+      gestión de proyectos internos, protección de datos y propiedad intelectual, gestión del talento humano
+      y relación con partes interesadas, desde la idea hasta la comercialización y soporte post-venta.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Contacto -->
+  <section id="contacto" class="p-16 bg-gray-800">
+    <h2 class="text-4xl font-bold mb-6 text-indigo-400">Contacto</h2>
+    <form class="grid gap-4 max-w-md">
+      <input type="text" placeholder="Nombre" class="p-3 rounded bg-gray-700 border border-gray-600">
+      <input type="email" placeholder="Correo" class="p-3 rounded bg-gray-700 border border-gray-600">
+      <textarea placeholder="Mensaje" class="p-3 rounded bg-gray-700 border border-gray-600"></textarea>
+      <button class="bg-indigo-500 px-6 py-3 rounded-lg shadow hover:bg-indigo-600">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gray-800 p-6 text-center">
+    <p>&copy; 2025 Pixel Force Studios - Todos los derechos reservados</p>
+  </footer>
+
+</body>
+</html>
